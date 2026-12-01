@@ -1,0 +1,4 @@
+(()=>{const n=document.querySelector('.nav');addEventListener('scroll',()=>n&&n.classList.toggle('scrolled',scrollY>8),{passive:true});
+const b=document.querySelector('.burger'),m=document.querySelector('.mnav');b&&b.addEventListener('click',()=>{m.classList.toggle('open');b.textContent=m.classList.contains('open')?'✕':'☰'});
+document.querySelectorAll('[data-tabs]').forEach(g=>{const bs=g.querySelectorAll('.tabs button'),ps=g.querySelectorAll('.tabpane');bs.forEach((x,i)=>x.addEventListener('click',()=>{bs.forEach(y=>y.classList.remove('on'));ps.forEach(y=>y.classList.remove('on'));x.classList.add('on');ps[i].classList.add('on')}))});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(e=>io.observe(e));})();
