@@ -184,6 +184,8 @@ footer .bottom{border-top:1px solid #2b2b2e;margin-top:46px;padding-top:24px;dis
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.float{animation:none}}
+/* 02/12/2026: no celular nada fica escondido (blocos altos nunca 'apareciam' e ficavam brancos) */
+@media(max-width:900px){.rv{opacity:1;transform:none;transition:none}}
 .legal h2{font-size:26px;margin:36px 0 8px}.legal p,.legal li{color:var(--t);margin-top:10px}.legal ul{padding-left:22px}
 /* ---- v2.1: estilo "faixas coloridas" (referência Wix tech template) ---- */
 :root{--sun:#FFC94D;--peach:#FFE3D1;--lilac:#E9E3FF;--sky:#DDF0FF;--blush:#FFE0EC}
