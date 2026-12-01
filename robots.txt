@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://hellocrewdesck-oss.github.io/sitemap.xml
+Sitemap: https://www.crewdesksoftware.com/sitemap.xml
