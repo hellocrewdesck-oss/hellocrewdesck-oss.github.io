@@ -241,3 +241,5 @@ footer .bottom{border-top:1px solid #2b2b2e;margin-top:46px;padding-top:24px;dis
 @media(max-width:1240px){.nav .right .btn-ghost{display:none}.nav .wrap{gap:16px}}
 /* 02/12/2026: celular — logo inteiro, botão menor, menos espaço vazio entre as partes */
 @media(max-width:600px){.nav .wrap{gap:10px}.nav .logo{flex-shrink:0}.nav .right{margin-left:auto}.nav .right .btn{padding:8px 12px;font-size:13px;white-space:nowrap}.burger{margin-left:4px}section{padding:56px 0}.phero{padding:40px 0 20px}}
+/* 02/12/2026: tabela de comparação legível no celular */
+@media(max-width:600px){table.cmp{font-size:13px;margin-top:32px}table.cmp th,table.cmp td{padding:10px 6px}table.cmp th{font-size:11px;letter-spacing:.04em}table.cmp td:first-child{width:44%}}
